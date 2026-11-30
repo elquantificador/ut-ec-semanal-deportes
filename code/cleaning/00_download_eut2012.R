@@ -4,11 +4,11 @@
 
 # Base de datos de la Encuesta de Uso del Tiempo (EUT) 2012 del Instituto Nacional de Estadística y Censos (INEC)
 
-# Se usa la copia local de data/ y la URL solo es respaldo si el archivo no está
+# Se usa la copia local de data/raw/ y la URL solo es respaldo si el archivo no está
 
 td <- tempdir() # Se crea un directorio temporal
 
-tf <- "data/Base EUT 2012.zip"
+tf <- "data/raw/Base EUT 2012.zip"
 
 if (!file.exists(tf)) {
   url <- "https://github.com/christianjaviersalasmarquez/ut-ec-semanal-deportes/raw/main/data/Base%20EUT%202012.zip"

@@ -9,14 +9,14 @@
 ## ------------------------------ Librerías ---------------------------------- ##
 ## --------------------------------------------------------------------------- ##
 
-if(!require(tidyverse)) install.packages("tidyverse", repos = "http://cran.us.r-project.org")
-if(!require(haven)) install.packages("haven", repos = "http://cran.us.r-project.org")
-if(!require(readr)) install.packages("readr", repos = "http://cran.us.r-project.org")
-if(!require(radiant.data)) install.packages("radiant.data", repos = "http://cran.us.r-project.org")
-if(!require(foreign)) install.packages("foreign", repos = "http://cran.us.r-project.org")
-if(!require(patchwork)) install.packages("patchwork", repos = "http://cran.us.r-project.org")
-if(!require(survey)) install.packages("survey", repos = "http://cran.us.r-project.org")
-if(!require(srvyr)) install.packages("srvyr", repos = "http://cran.us.r-project.org")
+library(tidyverse)
+library(haven)
+library(readr)
+library(radiant.data)
+library(foreign)
+library(patchwork)
+library(survey)
+library(srvyr)
 
 
 ## --------------------------------------------------------------------------- ##
@@ -26,8 +26,8 @@ if(!require(srvyr)) install.packages("srvyr", repos = "http://cran.us.r-project.
 # El orden importa: la manipulación necesita la ruta de la EUT 2012 que crea la
 # descarga, y el diseño muestral usa los objetos de la manipulación.
 
-source('code/deportes_download.R')
-source('code/deportes_data_manipulation.R')
+source('code/cleaning/00_download_eut2012.R')
+source('code/cleaning/01_clean_uso_tiempo.R')
 
 
 ## --------------------------------------------------------------------------- ##
@@ -243,7 +243,7 @@ plot1_articulo_deporte <-
                   theme = theme(plot.title = element_text(hjust = 0.5, colour="grey20", size=14),
                                 plot.caption = element_text(hjust = 0, colour="grey30")))
 
-ggsave("images/grafico1-articulo-deporte.png", device = "png", width = 12.5, height = 7, dpi = 900)
+ggsave("outputs/graphs/grafico1-articulo-deporte.png", device = "png", width = 12.5, height = 7, dpi = 900)
 
 
 
@@ -322,7 +322,7 @@ plot2_articulo1 <-
                   theme = theme(plot.title = element_text(hjust = 0.5, colour="grey20", size=14),
                                 plot.caption = element_text(hjust = 0, colour="grey30")))
 
-ggsave("images/grafico2-articulo-deporte.png", device = "png", width = 12.5, height = 7, dpi = 900)
+ggsave("outputs/graphs/grafico2-articulo-deporte.png", device = "png", width = 12.5, height = 7, dpi = 900)
 
 
 
@@ -401,5 +401,5 @@ plot3_articulo1 <-
                   theme = theme(plot.title = element_text(hjust = 0.5, colour="grey20", size=14),
                                 plot.caption = element_text(hjust = 0, colour="grey30")))
 
-ggsave("images/grafico3-articulo-deporte.png", device = "png", width = 12.5, height = 7, dpi = 900)
+ggsave("outputs/graphs/grafico3-articulo-deporte.png", device = "png", width = 12.5, height = 7, dpi = 900)
 

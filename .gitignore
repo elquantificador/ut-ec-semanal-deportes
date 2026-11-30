@@ -1,4 +1,30 @@
-.Rproj.user
+# RStudio y R
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
+Rplots.pdf
+
+# Datos: se regeneran con MASTER.R y se documentan en documentation/
+data/raw/*
+data/intermediate/*
+data/final/*
+!data/raw/README.md
+!data/intermediate/README.md
+!data/final/README.md
+
+# Insumos versionados desde la publicación original: los scripts los leen de
+# aquí y solo usan la copia del repositorio del autor como respaldo. Ver
+# documentation/ficha.md.
+!data/raw/Base EUT 2012.zip
+!data/raw/201912_multibdd_personas.sav.csv
+!data/raw/202012_multibdd_personas.csv
+!data/raw/202012_multibdd_educación_actfisica_tics.csv
+
+# Renders del artículo
+article/index.html
+article/*_files/
+
+# Intermedios del PDF del artículo. El PDF final, outputs/pdf/, se versiona.
+code/pdf/build/
+code/pdf/__pycache__/

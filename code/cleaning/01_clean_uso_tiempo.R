@@ -2,20 +2,20 @@
 ## ------------------------------ Librerías ---------------------------------- ##
 ## --------------------------------------------------------------------------- ##
 
-if(!require(tidyverse)) install.packages("tidyverse", repos = "http://cran.us.r-project.org")
-if(!require(haven)) install.packages("haven", repos = "http://cran.us.r-project.org")
-if(!require(readr)) install.packages("readr", repos = "http://cran.us.r-project.org")
-if(!require(radiant.data)) install.packages("radiant.data", repos = "http://cran.us.r-project.org")
-if(!require(gridExtra)) install.packages("gridExtra", repos = "http://cran.us.r-project.org")
-if(!require(grid)) install.packages("grid", repos = "http://cran.us.r-project.org")
+library(tidyverse)
+library(haven)
+library(readr)
+library(radiant.data)
+library(gridExtra)
+library(grid)
 
 
 ## --------------------------------------------------------------------------- ##
 ## ---------------------------- Bases de datos ------------------------------- ##
 ## --------------------------------------------------------------------------- ##
 
-# Lee la copia local de data/ y usa la URL solo si el archivo no está
-fuente_local <- function(archivo, url) if (file.exists(file.path("data", archivo))) file.path("data", archivo) else url
+# Lee la copia local de data/raw/ y usa la URL solo si el archivo no está
+fuente_local <- function(archivo, url) if (file.exists(file.path("data/raw", archivo))) file.path("data/raw", archivo) else url
 
 # 2012
 

@@ -7,7 +7,6 @@ repositorios.
 ## Identificación
 
 - **Título:** Uso del tiempo: ¿cuántas horas semanales dedican los ecuatorianos a la actividad física?
-- **Descripción del repositorio:** Artículo para 'El Quantificador' sobre la temática del uso del tiempo
 - **Autoría:** Christian Salas Márquez
 - **Fecha de publicación:** 2023-06-02
 - **Artículo publicado:** https://elquantificador.org/post/valores/2023-06-02-uso-del-tiempo-deportes/
@@ -16,7 +15,12 @@ repositorios.
 
 ## Estado
 
-Publicado el 2023-06-02 (el `.Rmd` del repositorio está fechado el 2023-05-15).
+Publicado el 2023-06-02 (el `.Rmd` del repositorio está fechado el
+2023-05-15). El texto publicado está en `article/index.md` y el PDF en
+`pdf/articulos/2023-06-02-actividad-fisica.pdf`. El repositorio se adaptó a la
+plantilla en noviembre de 2026: `Rscript MASTER.R` corre de punta a punta con
+los datos versionados y reproduce los tres gráficos del artículo con los mismos
+valores. Las figuras de `outputs/graphs/` no se copian a `article/images/`.
 
 ## Pregunta y alcance
 
@@ -29,54 +33,55 @@ desagregan por sexo, grupo de edad y, para Azuay, Guayas y Pichincha, por provin
 
 ## Requisitos
 
-- R: no documentada en el repositorio.
-- Paquetes de R: foreign, grid, gridExtra, haven, patchwork, radiant.data,
-  readr, srvyr, survey, tidyverse. Los scripts los instalan con
-  `if(!require(...)) install.packages(...)`.
+- R 4.5.2 (versión con la que se verificó la corrida).
+- Paquetes de R: foreign, grid, gridExtra (2.3), haven (2.5.5), patchwork
+  (1.3.2), purrr (1.2.1), radiant.data, readr, srvyr, survey (4.5), tidyverse
+  (2.0.0).
+- No hay pasos manuales: todos los insumos están en `data/raw/`.
 
 ## Fuentes de datos
 
 | Fuente | Institución | Periodo | Acceso | Script |
 |---|---|---|---|---|
-| Encuesta Específica de Uso del Tiempo (EUT) | INEC | 2012 | Lee `data/Base EUT 2012.zip`; si falta, lo descarga del GitHub del autor | `code/deportes_download.R` |
-| Encuesta Nacional Multipropósito de Hogares, personas | INEC | Diciembre 2019 | Lee el CSV de `data/`; si falta, lo descarga del GitHub del autor | `code/deportes_data_manipulation.R` |
-| Encuesta Nacional Multipropósito de Hogares, personas y educación, actividad física y TIC | INEC | Diciembre 2020 | Lee los CSV de `data/`; si faltan, los descarga del GitHub del autor | `code/deportes_data_manipulation.R` |
+| Encuesta Específica de Uso del Tiempo (EUT) | INEC | 2012 | Versionada en `data/raw/Base EUT 2012.zip`; si falta, se baja del GitHub del autor | `code/cleaning/00_download_eut2012.R` |
+| Encuesta Nacional Multipropósito de Hogares, personas | INEC | Diciembre 2019 | Versionada en `data/raw/`; si falta, se baja del GitHub del autor | `code/cleaning/01_clean_uso_tiempo.R` |
+| Encuesta Nacional Multipropósito de Hogares, personas y educación, actividad física y TIC | INEC | Diciembre 2020 | Versionadas en `data/raw/`; si faltan, se bajan del GitHub del autor | `code/cleaning/01_clean_uso_tiempo.R` |
 
 Enlaces oficiales citados en el artículo: EUT 2012,
 https://www.ecuadorencifras.gob.ec/uso-del-tiempo-2/; Multipropósito 2019,
 https://www.ecuadorencifras.gob.ec/encuesta-nacional-multiproposito-de-hogares-2019/;
 Multipropósito 2020,
 https://www.ecuadorencifras.gob.ec/encuesta-nacional-multiproposito-de-hogares/.
-Los scripts leen primero las copias locales de `data/`; la URL del repositorio
-`christianjaviersalasmarquez/ut-ec-semanal-deportes` (rama `main`) es solo respaldo.
-Las copias locales tienen el mismo contenido que esa descarga.
+Los cuatro archivos siguen versionados en `data/raw/` (el `.gitignore` los
+exceptúa), porque los scripts los leen de ahí y el autor los preparó a partir
+de las descargas del INEC (los CSV de 2019 y 2020 son exportaciones del autor).
+La URL del repositorio `christianjaviersalasmarquez/ut-ec-semanal-deportes`
+(rama `main`) es solo respaldo y tiene el mismo contenido.
 
 ## Salidas
 
-- `images/grafico1-articulo-deporte.png`: horas semanales promedio de ejercicio o deporte por sexo, para 2012, 2019 y 2020.
-- `images/grafico2-articulo-deporte.png`: horas semanales promedio por sexo y grupo de edad en los tres años.
-- `images/grafico3-articulo-deporte.png`: horas semanales promedio por sexo en Azuay, Guayas y Pichincha, en los tres años.
-- `report/texto-articulo-deporte.Rmd`, con sus versiones `.docx` y `.html`: texto del artículo.
+- `outputs/graphs/grafico1-articulo-deporte.png`: horas semanales promedio de
+  ejercicio o deporte por sexo, para 2012, 2019 y 2020 (gráfico 1 del
+  artículo).
+- `outputs/graphs/grafico2-articulo-deporte.png`: horas semanales promedio por
+  sexo y grupo de edad en los tres años (gráfico 2).
+- `outputs/graphs/grafico3-articulo-deporte.png`: horas semanales promedio por
+  sexo en Azuay, Guayas y Pichincha, en los tres años (gráfico 3).
+- `outputs/tables/session_info.txt`: registro de la corrida.
 
-## Cómo replicar en este repositorio
+## Organización del código
 
-El README anterior solo ofrece dos formas generales (clonar con Git o
-descargar el zip del repositorio) y pide tener el software instalado; los
-pasos siguientes se deducen de los scripts. No hay `MASTER.R` ni `renv`.
+`MASTER.R` corre `code/analysis/01_describe_deporte.R`, que llama con
+`source()`, en el orden original, a `code/cleaning/00_download_eut2012.R`
+(descomprime la EUT 2012 en una carpeta temporal y deja su ruta en memoria) y
+a `code/cleaning/01_clean_uso_tiempo.R` (lee las tres bases y construye las
+variables). Por eso esos dos scripts no se repiten en `MASTER.R`.
 
-1. Clona o descarga el repositorio y abre `ut-ec-semanal-deportes.Rproj`,
-   o bien ejecuta R desde la raíz del repositorio. Las rutas son relativas a
-   esa raíz, así que no hace falta RStudio.
-2. Ejecuta `code/deportes_analysis.R`. Este script llama, en orden, a
-   `code/deportes_download.R` (descomprime la base EUT 2012 desde
-   `data/Base EUT 2012.zip` en un directorio temporal) y a
-   `code/deportes_data_manipulation.R` (lee la EUT 2012 y las bases 2019 y
-   2020 de `data/` y crea objetos como `UT111_UT2012`).
-3. El análisis guarda los tres gráficos en `images/`. Para el texto,
-   compila `report/texto-articulo-deporte.Rmd`.
-
-Solo se necesita conexión a internet para instalar paquetes o si falta algún
-archivo de `data/`.
+Cambios hechos a los scripts del autor al adaptar el repositorio: rutas a
+`data/raw/`, `outputs/graphs/` y `code/cleaning/`, y `library()` en lugar de
+las instalaciones automáticas. Los cálculos no cambiaron. El `.Rmd` del
+artículo, sus versiones `.docx` y `.html` y sus archivos de citas están en
+`documentation/archive/report/`.
 
 ## README anterior
 
