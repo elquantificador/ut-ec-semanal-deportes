@@ -1,0 +1,446 @@
+{
+  "id": "deportes-2023-grafico2",
+  "kind": "facet-bar",
+  "config": {
+    "heading": {
+      "title": "Promedio de horas semanales en hacer ejercicio o practicar algún deporte en 2012, 2019, y 2020 (por grupo de edad y por sexo)"
+    },
+    "source_note": "Fuente: Encuesta Específica de Uso del Tiempo (EUT) 2012, Encuesta Multipropósito 2019 y Encuesta Multipropósito 2020. Nota: Las barras de error representan intervalos de confianza de 95% para la media",
+    "facet": "anio",
+    "horizontal": true,
+    "x": "edad_rango",
+    "x_order": ["Edad entre 12 y 19 años", "Edad entre 20 y 29 años", "Edad entre 30 y 39 años", "Edad entre 40 y 49 años", "Edad entre 50 y 59 años", "Edad entre 60 y 69 años", "Edad mayor a 70 años"],
+    "series": "sexo",
+    "series_order": ["Mujer", "Hombre"],
+    "y": "media",
+    "low": "li",
+    "high": "ls",
+    "label": "etiqueta",
+    "value_format": "decimal2",
+    "y_domain": [0, 2.5],
+    "palette": {
+      "Hombre": "#647A8F",
+      "Mujer": "#FFAC8E"
+    },
+    "columns": 1,
+    "category_mobile_labels": {
+      "Edad entre 12 y 19 años": "12 a 19 años",
+      "Edad entre 20 y 29 años": "20 a 29 años",
+      "Edad entre 30 y 39 años": "30 a 39 años",
+      "Edad entre 40 y 49 años": "40 a 49 años",
+      "Edad entre 50 y 59 años": "50 a 59 años",
+      "Edad entre 60 y 69 años": "60 a 69 años",
+      "Edad mayor a 70 años": "70 años o más"
+    },
+    "tip_fields": [
+      {
+        "field": "anio",
+        "label": "Año"
+      },
+      {
+        "field": "edad_rango",
+        "label": "Grupo de edad"
+      },
+      {
+        "field": "sexo",
+        "label": "Sexo"
+      },
+      {
+        "field": "media",
+        "label": "Promedio de horas",
+        "format": "decimal2"
+      },
+      {
+        "field": "li",
+        "label": "Límite inferior (IC 95%)",
+        "format": "decimal2"
+      },
+      {
+        "field": "ls",
+        "label": "Límite superior (IC 95%)",
+        "format": "decimal2"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 12 y 19 años",
+      "sexo": "Hombre",
+      "media": 1.777,
+      "li": 1.641,
+      "ls": 1.913,
+      "etiqueta": "1,78"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 12 y 19 años",
+      "sexo": "Mujer",
+      "media": 0.59,
+      "li": 0.505,
+      "ls": 0.674,
+      "etiqueta": "0,59"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 20 y 29 años",
+      "sexo": "Hombre",
+      "media": 1.31,
+      "li": 1.192,
+      "ls": 1.428,
+      "etiqueta": "1,31"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 20 y 29 años",
+      "sexo": "Mujer",
+      "media": 0.392,
+      "li": 0.311,
+      "ls": 0.473,
+      "etiqueta": "0,39"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 30 y 39 años",
+      "sexo": "Hombre",
+      "media": 0.915,
+      "li": 0.824,
+      "ls": 1.007,
+      "etiqueta": "0,92"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 30 y 39 años",
+      "sexo": "Mujer",
+      "media": 0.324,
+      "li": 0.262,
+      "ls": 0.386,
+      "etiqueta": "0,32"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 40 y 49 años",
+      "sexo": "Hombre",
+      "media": 0.696,
+      "li": 0.603,
+      "ls": 0.788,
+      "etiqueta": "0,7"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 40 y 49 años",
+      "sexo": "Mujer",
+      "media": 0.283,
+      "li": 0.217,
+      "ls": 0.348,
+      "etiqueta": "0,28"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 50 y 59 años",
+      "sexo": "Hombre",
+      "media": 0.412,
+      "li": 0.346,
+      "ls": 0.479,
+      "etiqueta": "0,41"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 50 y 59 años",
+      "sexo": "Mujer",
+      "media": 0.231,
+      "li": 0.175,
+      "ls": 0.287,
+      "etiqueta": "0,23"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 60 y 69 años",
+      "sexo": "Hombre",
+      "media": 0.412,
+      "li": 0.236,
+      "ls": 0.588,
+      "etiqueta": "0,41"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad entre 60 y 69 años",
+      "sexo": "Mujer",
+      "media": 0.286,
+      "li": 0.15,
+      "ls": 0.422,
+      "etiqueta": "0,29"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad mayor a 70 años",
+      "sexo": "Hombre",
+      "media": 0.272,
+      "li": 0.173,
+      "ls": 0.37,
+      "etiqueta": "0,27"
+    },
+    {
+      "anio": "2012",
+      "edad_rango": "Edad mayor a 70 años",
+      "sexo": "Mujer",
+      "media": 0.101,
+      "li": 0.053,
+      "ls": 0.149,
+      "etiqueta": "0,1"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 12 y 19 años",
+      "sexo": "Hombre",
+      "media": 2.097,
+      "li": 1.976,
+      "ls": 2.218,
+      "etiqueta": "2,1"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 12 y 19 años",
+      "sexo": "Mujer",
+      "media": 1.353,
+      "li": 1.255,
+      "ls": 1.45,
+      "etiqueta": "1,35"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 20 y 29 años",
+      "sexo": "Hombre",
+      "media": 1.609,
+      "li": 1.492,
+      "ls": 1.725,
+      "etiqueta": "1,61"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 20 y 29 años",
+      "sexo": "Mujer",
+      "media": 0.69,
+      "li": 0.616,
+      "ls": 0.764,
+      "etiqueta": "0,69"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 30 y 39 años",
+      "sexo": "Hombre",
+      "media": 1.253,
+      "li": 1.132,
+      "ls": 1.374,
+      "etiqueta": "1,25"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 30 y 39 años",
+      "sexo": "Mujer",
+      "media": 0.726,
+      "li": 0.637,
+      "ls": 0.814,
+      "etiqueta": "0,73"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 40 y 49 años",
+      "sexo": "Hombre",
+      "media": 0.924,
+      "li": 0.838,
+      "ls": 1.01,
+      "etiqueta": "0,92"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 40 y 49 años",
+      "sexo": "Mujer",
+      "media": 0.58,
+      "li": 0.509,
+      "ls": 0.652,
+      "etiqueta": "0,58"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 50 y 59 años",
+      "sexo": "Hombre",
+      "media": 0.868,
+      "li": 0.766,
+      "ls": 0.971,
+      "etiqueta": "0,87"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 50 y 59 años",
+      "sexo": "Mujer",
+      "media": 0.646,
+      "li": 0.554,
+      "ls": 0.737,
+      "etiqueta": "0,65"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 60 y 69 años",
+      "sexo": "Hombre",
+      "media": 0.976,
+      "li": 0.833,
+      "ls": 1.119,
+      "etiqueta": "0,98"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad entre 60 y 69 años",
+      "sexo": "Mujer",
+      "media": 0.656,
+      "li": 0.555,
+      "ls": 0.756,
+      "etiqueta": "0,66"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad mayor a 70 años",
+      "sexo": "Hombre",
+      "media": 0.719,
+      "li": 0.592,
+      "ls": 0.845,
+      "etiqueta": "0,72"
+    },
+    {
+      "anio": "2019",
+      "edad_rango": "Edad mayor a 70 años",
+      "sexo": "Mujer",
+      "media": 0.365,
+      "li": 0.289,
+      "ls": 0.441,
+      "etiqueta": "0,36"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 12 y 19 años",
+      "sexo": "Hombre",
+      "media": 1.823,
+      "li": 1.663,
+      "ls": 1.984,
+      "etiqueta": "1,82"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 12 y 19 años",
+      "sexo": "Mujer",
+      "media": 0.855,
+      "li": 0.731,
+      "ls": 0.979,
+      "etiqueta": "0,85"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 20 y 29 años",
+      "sexo": "Hombre",
+      "media": 1.784,
+      "li": 1.606,
+      "ls": 1.963,
+      "etiqueta": "1,78"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 20 y 29 años",
+      "sexo": "Mujer",
+      "media": 0.83,
+      "li": 0.689,
+      "ls": 0.971,
+      "etiqueta": "0,83"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 30 y 39 años",
+      "sexo": "Hombre",
+      "media": 1.288,
+      "li": 1.094,
+      "ls": 1.481,
+      "etiqueta": "1,29"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 30 y 39 años",
+      "sexo": "Mujer",
+      "media": 0.745,
+      "li": 0.613,
+      "ls": 0.877,
+      "etiqueta": "0,74"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 40 y 49 años",
+      "sexo": "Hombre",
+      "media": 1.146,
+      "li": 0.957,
+      "ls": 1.336,
+      "etiqueta": "1,15"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 40 y 49 años",
+      "sexo": "Mujer",
+      "media": 0.664,
+      "li": 0.515,
+      "ls": 0.813,
+      "etiqueta": "0,66"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 50 y 59 años",
+      "sexo": "Hombre",
+      "media": 0.772,
+      "li": 0.632,
+      "ls": 0.912,
+      "etiqueta": "0,77"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 50 y 59 años",
+      "sexo": "Mujer",
+      "media": 0.625,
+      "li": 0.47,
+      "ls": 0.78,
+      "etiqueta": "0,63"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 60 y 69 años",
+      "sexo": "Hombre",
+      "media": 0.719,
+      "li": 0.565,
+      "ls": 0.873,
+      "etiqueta": "0,72"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad entre 60 y 69 años",
+      "sexo": "Mujer",
+      "media": 0.536,
+      "li": 0.397,
+      "ls": 0.675,
+      "etiqueta": "0,54"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad mayor a 70 años",
+      "sexo": "Hombre",
+      "media": 0.44,
+      "li": 0.292,
+      "ls": 0.589,
+      "etiqueta": "0,44"
+    },
+    {
+      "anio": "2020",
+      "edad_rango": "Edad mayor a 70 años",
+      "sexo": "Mujer",
+      "media": 0.307,
+      "li": 0.181,
+      "ls": 0.432,
+      "etiqueta": "0,31"
+    }
+  ]
+}

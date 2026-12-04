@@ -1,0 +1,219 @@
+{
+  "id": "deportes-2023-grafico3",
+  "kind": "facet-bar",
+  "config": {
+    "heading": {
+      "title": "Promedio de horas semanales en hacer ejercicio o practicar algún deporte en 2012, 2019, y 2020 (por provincia y por sexo)"
+    },
+    "source_note": "Fuente: Encuesta Específica de Uso del Tiempo (EUT) 2012, Encuesta Multipropósito 2019 y Encuesta Multipropósito 2020. Nota: Las barras de error representan intervalos de confianza de 95% para la media",
+    "facet": "anio",
+    "x": "prov",
+    "x_order": ["Azuay", "Guayas", "Pichincha"],
+    "series": "sexo",
+    "series_order": ["Hombre", "Mujer"],
+    "y": "media",
+    "low": "li",
+    "high": "ls",
+    "label": "etiqueta",
+    "value_format": "decimal2",
+    "y_domain": [0, 2.4],
+    "palette": {
+      "Hombre": "#647A8F",
+      "Mujer": "#FFAC8E"
+    },
+    "tip_fields": [
+      {
+        "field": "anio",
+        "label": "Año"
+      },
+      {
+        "field": "prov",
+        "label": "Provincia"
+      },
+      {
+        "field": "sexo",
+        "label": "Sexo"
+      },
+      {
+        "field": "media",
+        "label": "Promedio de horas",
+        "format": "decimal2"
+      },
+      {
+        "field": "li",
+        "label": "Límite inferior (IC 95%)",
+        "format": "decimal2"
+      },
+      {
+        "field": "ls",
+        "label": "Límite superior (IC 95%)",
+        "format": "decimal2"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "anio": "2012",
+      "prov": "Azuay",
+      "sexo": "Hombre",
+      "media": 0.947,
+      "li": 0.812,
+      "ls": 1.081,
+      "etiqueta": "0,95"
+    },
+    {
+      "anio": "2012",
+      "prov": "Azuay",
+      "sexo": "Mujer",
+      "media": 0.367,
+      "li": 0.29,
+      "ls": 0.445,
+      "etiqueta": "0,37"
+    },
+    {
+      "anio": "2012",
+      "prov": "Guayas",
+      "sexo": "Hombre",
+      "media": 0.752,
+      "li": 0.636,
+      "ls": 0.867,
+      "etiqueta": "0,75"
+    },
+    {
+      "anio": "2012",
+      "prov": "Guayas",
+      "sexo": "Mujer",
+      "media": 0.285,
+      "li": 0.196,
+      "ls": 0.373,
+      "etiqueta": "0,28"
+    },
+    {
+      "anio": "2012",
+      "prov": "Pichincha",
+      "sexo": "Hombre",
+      "media": 0.731,
+      "li": 0.617,
+      "ls": 0.844,
+      "etiqueta": "0,73"
+    },
+    {
+      "anio": "2012",
+      "prov": "Pichincha",
+      "sexo": "Mujer",
+      "media": 0.371,
+      "li": 0.262,
+      "ls": 0.48,
+      "etiqueta": "0,37"
+    },
+    {
+      "anio": "2019",
+      "prov": "Azuay",
+      "sexo": "Hombre",
+      "media": 1.348,
+      "li": 1.182,
+      "ls": 1.514,
+      "etiqueta": "1,35"
+    },
+    {
+      "anio": "2019",
+      "prov": "Azuay",
+      "sexo": "Mujer",
+      "media": 0.714,
+      "li": 0.58,
+      "ls": 0.848,
+      "etiqueta": "0,71"
+    },
+    {
+      "anio": "2019",
+      "prov": "Guayas",
+      "sexo": "Hombre",
+      "media": 0.812,
+      "li": 0.721,
+      "ls": 0.904,
+      "etiqueta": "0,81"
+    },
+    {
+      "anio": "2019",
+      "prov": "Guayas",
+      "sexo": "Mujer",
+      "media": 0.441,
+      "li": 0.377,
+      "ls": 0.504,
+      "etiqueta": "0,44"
+    },
+    {
+      "anio": "2019",
+      "prov": "Pichincha",
+      "sexo": "Hombre",
+      "media": 1.492,
+      "li": 1.374,
+      "ls": 1.61,
+      "etiqueta": "1,49"
+    },
+    {
+      "anio": "2019",
+      "prov": "Pichincha",
+      "sexo": "Mujer",
+      "media": 0.974,
+      "li": 0.889,
+      "ls": 1.059,
+      "etiqueta": "0,97"
+    },
+    {
+      "anio": "2020",
+      "prov": "Azuay",
+      "sexo": "Hombre",
+      "media": 1.503,
+      "li": 1.178,
+      "ls": 1.827,
+      "etiqueta": "1,5"
+    },
+    {
+      "anio": "2020",
+      "prov": "Azuay",
+      "sexo": "Mujer",
+      "media": 0.893,
+      "li": 0.695,
+      "ls": 1.092,
+      "etiqueta": "0,89"
+    },
+    {
+      "anio": "2020",
+      "prov": "Guayas",
+      "sexo": "Hombre",
+      "media": 0.682,
+      "li": 0.556,
+      "ls": 0.808,
+      "etiqueta": "0,68"
+    },
+    {
+      "anio": "2020",
+      "prov": "Guayas",
+      "sexo": "Mujer",
+      "media": 0.282,
+      "li": 0.217,
+      "ls": 0.348,
+      "etiqueta": "0,28"
+    },
+    {
+      "anio": "2020",
+      "prov": "Pichincha",
+      "sexo": "Hombre",
+      "media": 1.659,
+      "li": 1.409,
+      "ls": 1.908,
+      "etiqueta": "1,66"
+    },
+    {
+      "anio": "2020",
+      "prov": "Pichincha",
+      "sexo": "Mujer",
+      "media": 1.129,
+      "li": 0.902,
+      "ls": 1.356,
+      "etiqueta": "1,13"
+    }
+  ]
+}
