@@ -1,0 +1,99 @@
+{
+  "id": "deportes-2023-grafico1",
+  "kind": "facet-bar",
+  "config": {
+    "heading": {
+      "title": "Promedio de horas semanales en hacer ejercicio o practicar algún deporte en 2012, 2019, y 2020 (por sexo)"
+    },
+    "source_note": "Fuente: Encuesta Específica de Uso del Tiempo (EUT) 2012, Encuesta Multipropósito 2019 y Encuesta Multipropósito 2020. Nota: Las barras de error representan intervalos de confianza de 95% para la media",
+    "facet": "anio",
+    "x": "sexo",
+    "y": "media",
+    "low": "li",
+    "high": "ls",
+    "label": "etiqueta",
+    "value_format": "decimal2",
+    "y_domain": [0, 1.3],
+    "palette": {
+      "Hombre": "#647A8F",
+      "Mujer": "#FFAC8E"
+    },
+    "legend": true,
+    "tip_fields": [
+      {
+        "field": "anio",
+        "label": "Año"
+      },
+      {
+        "field": "sexo",
+        "label": "Sexo"
+      },
+      {
+        "field": "media",
+        "label": "Promedio de horas",
+        "format": "decimal2"
+      },
+      {
+        "field": "li",
+        "label": "Límite inferior (IC 95%)",
+        "format": "decimal2"
+      },
+      {
+        "field": "ls",
+        "label": "Límite superior (IC 95%)",
+        "format": "decimal2"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "anio": "2012",
+      "sexo": "Hombre",
+      "media": 0.774,
+      "li": 0.732,
+      "ls": 0.817,
+      "etiqueta": "0,77"
+    },
+    {
+      "anio": "2012",
+      "sexo": "Mujer",
+      "media": 0.278,
+      "li": 0.246,
+      "ls": 0.309,
+      "etiqueta": "0,28"
+    },
+    {
+      "anio": "2019",
+      "sexo": "Hombre",
+      "media": 1.044,
+      "li": 1.001,
+      "ls": 1.086,
+      "etiqueta": "1,04"
+    },
+    {
+      "anio": "2019",
+      "sexo": "Mujer",
+      "media": 0.602,
+      "li": 0.572,
+      "ls": 0.632,
+      "etiqueta": "0,6"
+    },
+    {
+      "anio": "2020",
+      "sexo": "Hombre",
+      "media": 1.102,
+      "li": 1.029,
+      "ls": 1.175,
+      "etiqueta": "1,1"
+    },
+    {
+      "anio": "2020",
+      "sexo": "Mujer",
+      "media": 0.589,
+      "li": 0.533,
+      "ls": 0.645,
+      "etiqueta": "0,59"
+    }
+  ]
+}
