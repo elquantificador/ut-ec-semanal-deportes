@@ -13,7 +13,7 @@ tags:
 - Género
 - Uso del tiempo
 description: Analizamos cuántas horas semanales dedican los ecuatorianos a la actividad física y cómo cambia ese tiempo según sexo, edad y territorio.
-doc_id: QNT-DCC4-A9C0-4CF9
+doc_id: QNT-1759-69CF-0E0B
 edition: Febrero - Agosto 2023
 bibliography: references.bib
 csl: citation-es.csl
